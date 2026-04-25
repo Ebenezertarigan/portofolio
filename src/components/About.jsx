@@ -26,7 +26,7 @@ const About = () => {
               </div>
             </div>
             <div className="absolute -bottom-10 -right-10 p-10 bg-white/80 dark:bg-white/5 backdrop-blur-2xl border border-gray-200 dark:border-white/10 rounded-[2.5rem] hidden md:block shadow-xl dark:shadow-none">
-              <div className="text-4xl font-bold text-gray-900 dark:text-white mb-2">05+</div>
+              <div className="text-4xl font-bold text-gray-900 dark:text-white mb-2">100++</div>
               <div className="text-[10px] uppercase tracking-[0.2em] text-gray-500 font-bold leading-relaxed">{t.about.exp}</div>
             </div>
           </motion.div>
@@ -48,7 +48,7 @@ const About = () => {
               <p>{t.about.p2}</p>
               <p>{t.about.make}</p>
             </div>
-            
+
             <div className="mt-12 flex gap-12">
               <div>
                 <div className="text-2xl font-bold text-gray-900 dark:text-white mb-1">20+</div>
